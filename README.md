@@ -13,10 +13,10 @@ each uploaded images will go into `public/`
 > [!NOTE]
 > Only `png`, `jpg` and `gif` are supported.
 
-| Route                      | Infos                                              |
-|----------------------------|----------------------------------------------------|
-|`localhost:3469/upload`      | POST, PNG/JPEG/GIF Data, returns created image name|
-|`localhost:3469/image/:image`| GET, PNG/JPEG/GIF Data, returns image data         |
+| Route                       | Infos                                                                 |
+|-----------------------------|-----------------------------------------------------------------------|
+|`localhost:3469/upload?name` | POST with optional name, PNG/JPEG/GIF Data, returns created image name|
+|`localhost:3469/image/:image`| GET, PNG/JPEG/GIF Data, returns image data                            |
 
 ## Building
 imload has no dependencies, except for [Go](https://go.dev)

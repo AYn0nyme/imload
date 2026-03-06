@@ -18,6 +18,7 @@ func UploadImage(img image.Image, imgType, imgName string) (error, string) {
 	if imageExtension, err = mime.ExtensionsByType(imgType); err != nil {
 		return err, ""
 	}
+	// TODO: Prevent overwriting existing images
 	if imgFile, err = os.OpenFile(path.Join("public", imgName + imageExtension[0]), os.O_WRONLY | os.O_CREATE, 0644); err != nil {
 		return err, ""
 	}
