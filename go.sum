@@ -1,0 +1,4 @@
+github.com/AYn0nyme/orenorouter v0.0.8 h1:CUCH+VISm9rfaklZJrMDX2kV8NklqabgTxsUaCy673o=
+github.com/AYn0nyme/orenorouter v0.0.8/go.mod h1:pdGLnpU32YbcqIsm7aIUZCTTMaudBVlw/a19uosuXsM=
+github.com/rs/cors v1.11.1 h1:eU3gRzXLRK57F5rKMGMZURNdIG4EoAmX8k94r9wXWHA=
+github.com/rs/cors v1.11.1/go.mod h1:XyqrcTp5zjWr1wsJ8PIRZssZ8b/WMcMf71DJnit4EMU=
